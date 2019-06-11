@@ -48,9 +48,10 @@ The official REDS datasets have not been released yet. You can download them fro
 | [Deblurring](https://competitions.codalab.org/competitions/21475#participate-get-data)  | [train_blur - part1](https://data.vision.ee.ethz.ch/timofter/NTIRE19video/train_blur_part1.zip),  [part2](https://data.vision.ee.ethz.ch/timofter/NTIRE19video/train_blur_part2.zip), [part3](https://data.vision.ee.ethz.ch/timofter/NTIRE19video/train_blur_part3.zip) | [val_blur](https://data.vision.ee.ethz.ch/timofter/NTIRE19video/val_blur.zip) |[test_blur](https://data.vision.ee.ethz.ch/timofter/NTIRE19video/test_blur.zip) |
 | [Deblurring - Compression](https://competitions.codalab.org/competitions/21476#participate-get_data)  | [train_blur_comp - part1](https://data.vision.ee.ethz.ch/timofter/NTIRE19video/train_blur_comp_part1.zip),  [part2](https://data.vision.ee.ethz.ch/timofter/NTIRE19video/train_blur_comp_part2.zip), [part3](https://data.vision.ee.ethz.ch/timofter/NTIRE19video/train_blur_comp_part3.zip) | [val_blur_comp](https://data.vision.ee.ethz.ch/timofter/NTIRE19video/val_blur_comp.zip) |[test_blur_comp](https://data.vision.ee.ethz.ch/timofter/NTIRE19video/test_blur_comp.zip) |
 2. Re-group the datasets<br/>
-TODO
+We rename the clips in the original validation set, starting from 240 ... It can be acommplished by [`data_scripts/regroup_REDS.py`](https://github.com/xinntao/EDVR/blob/dev/codes/data_scripts/regroup_REDS.py).
+Note that the REDS4 will be excluded in the data loader, so there is no need to remove the REDS4 explicitly.
 3. Generate the datasets in LMDB format<br/>
-TODO
+Use the script [`data_scripts/create_lmdb_mp.py`](https://github.com/xinntao/EDVR/blob/master/codes/data_scripts/create_lmdb_mp.py) to generate the lmdb file. Note that: 1) you need to modify the configurations in the script; 2) the script will read all the image into the memory first, so it consumes lots of memory. If you decrease memory usage, you need to modify it.
 ```
 @InProceedings{nah2019reds,
   author    = {Nah, Seungjun and Baik, Sungyong and Hong, Seokil and Moon, Gyeongsik and Son, Sanghyun and Timofte, Radu and Lee, Kyoung Mu},
@@ -66,9 +67,9 @@ There is a `sep_trainlist.txt` file recording the training samples in the downlo
 1. Download the dataset<br/>
 Download the [`Septuplets dataset --> The original training + test set (82GB)`](http://data.csail.mit.edu/tofu/dataset/vimeo_septuplet.zip). This is the **Ground-Truth (GT)**.
 2. Generate the GT dataset in LMDB format<br/>
-Use the script [`data_scripts/create_lmdb_mp.py`](https://github.com/xinntao/EDVR/blob/master/codes/data_scripts/create_lmdb_mp.py) to generate the lmdb file. Note that: 1) you need to modify the configurations in the script; 2) the script will read all the image into the memory first, so it consumes lots of memory. You need to modify it.
+Use the script [`data_scripts/create_lmdb_mp.py`](https://github.com/xinntao/EDVR/blob/master/codes/data_scripts/create_lmdb_mp.py) to generate the lmdb file. Note that: 1) you need to modify the configurations in the script; 2) the script will read all the image into the memory first, so it consumes lots of memory. If you decrease memory usage, you need to modify it.
 3. Generate the low-resolution images<br/>
-The low-resolution images in the Vimeo90K test dataset are generated with the MATLAB bicubic downsampling kernel. Use the script [``]() (run in MATLAB) to generate the low-resolution images.
+The low-resolution images in the Vimeo90K test dataset are generated with the MATLAB bicubic downsampling kernel. Use the script [`data_scripts/generate_LR_Vimeo90K.m`](https://github.com/xinntao/EDVR/blob/dev/codes/data_scripts/generate_LR_Vimeo90K.m) (run in MATLAB) to generate the low-resolution images.
 4. Generate the LR dataset in LMDB format<br/>
 Same as Step 2.
 ```
