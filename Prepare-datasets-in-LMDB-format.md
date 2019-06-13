@@ -1,4 +1,4 @@
-We organize the training datasets in [LDMB](https://lmdb.readthedocs.io/en/release/) (Lightning Memory-Mapped Database) format for **faster IO speed**. <br/>
+We organize the training datasets in [LMDB](https://lmdb.readthedocs.io/en/release/) (Lightning Memory-Mapped Database) format for **faster IO speed**. <br/>
 Besides the standard lmdb folder, we add an extra `meta_info.pkl` file to record the **meta information** of the dataset, such as the dataset name, keys and resolution of each image in the dataset.
 
 Take the REDS dataset for example, the folder structure and meta information are as follows:
