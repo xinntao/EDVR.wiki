@@ -10,3 +10,7 @@
 Distributed training with eight GPUs
 
 `python -m torch.distributed.launch --nproc_per_node=8 --master_port=4321 train.py -opt options/train/train_EDVR_woTSA_M.yml --launcher pytorch`
+
+We provide the training configurations for a moderate model with channel size = 64 and back residual block number = 10. <br/>
+1. Train with the config `train_EDVR_woTSA_M.yml`
+2. Train with the config `train_EDVR_M.yml`, whose initialization is from the model of Step 1.
