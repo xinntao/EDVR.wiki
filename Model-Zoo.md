@@ -30,8 +30,7 @@ EDVR\_(training dataset)\_(track name)\_(model complexity)
 
 <sup>1</sup> Y or RGB denotes the evaluation on Y (luminance) or RGB channels.
 ## DUF
-The models are converted from the [officially released models](https://github.com/yhjo09/VSR-DUF).
-
+The models are converted from the [officially released models](https://github.com/yhjo09/VSR-DUF). <br/>
 [Download Models from Google Drive](https://drive.google.com/open?id=1seY9nclMuwk_SpqKQhx1ItTcQShM5R50)
 
 | Model name | [Test Set] PSNR/SSIM | Official Results |
@@ -41,3 +40,13 @@ The models are converted from the [officially released models](https://github.co
 | DUF_x4_16L | [Vid4]  | |
 
 ## TOF
+The models are converted from the [officially released models](https://github.com/anchen1011/toflow).<br/>
+[Download Models from Google Drive](https://drive.google.com/open?id=18kJcxPLeNK8e0kYEiwmsnu9wVmhdMFFG)
+
+| Model name | [Test Set] PSNR/SSIM | Official Results<sup>1</sup> |
+|:----------:|:----------:|:----------:|
+| TOF_official<sup>2</sup> | [Vid4] (Y<sup>3</sup>) 25.86/0.7626 [[↓Results]](https://drive.google.com/open?id=1Xp5U6uZeM44ShzawfuW_E-NmQ30hk-Be)<br/> (RGB)  24.38/0.7403 | (Y) 25.89/0.7651 [[↓Results]](https://drive.google.com/open?id=1WY3CcdzbRhpvDi3aGc1jAhIbeC6GUrM8)<br/> (RGB)  24.41/0.7428 |
+
+<sup>1</sup> The official results are obtained by running the official codes and models. Note that TOFlow does not provide a strategy for border frame recovery and we simply use a `replicate` strategy for border frames. <br/>
+<sup>2</sup> The converted model has slightly different results, due to the implementation. We use `new_info` strategy for border frames. <br/>
+<sup>3</sup> Y or RGB denotes the evaluation on Y (luminance) or RGB channels.
