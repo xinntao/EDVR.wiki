@@ -33,11 +33,18 @@ EDVR\_(training dataset)\_(track name)\_(model complexity)
 The models are converted from the [officially released models](https://github.com/yhjo09/VSR-DUF). <br/>
 [Download Models from Google Drive](https://drive.google.com/open?id=1seY9nclMuwk_SpqKQhx1ItTcQShM5R50)
 
-| Model name | [Test Set] PSNR/SSIM | Official Results |
+| Model name | [Test Set] PSNR/SSIM<sup>1</sup> | Official Results<sup>2</sup> |
 |:----------:|:----------:|:----------:|
-| DUF_x4_52L | [Vid4]  | |
-| DUF_x4_28L | [Vid4]  | |
-| DUF_x4_16L | [Vid4]  | |
+| DUF_x4_52L_official<sup>3</sup> | [Vid4] (Y<sup>4</sup>) 27.33/0.8319 [[↓Results]](https://drive.google.com/open?id=1U9xGhlDSpPPQvKN0BAzXfjUCvaFxwsQf)<br/> (RGB) 25.80/0.8138   | (Y) 27.33/0.8318 [[↓Results]](https://drive.google.com/open?id=1HUmf__cSL7td7J4cXo2wvbVb14Y8YG2j)<br/> (RGB) 25.79/0.8136 |
+| DUF_x4_28L_official | [Vid4]  | |
+| DUF_x4_16L_official | [Vid4]  | |
+| DUF_x3_16L_official | [Vid4]  | |
+| DUF_x2_16L_official | [Vid4]  | |
+
+<sup>1</sup> We crop eight pixels near image boundary for DUF due to its severe boundary effects. <br/>
+<sup>2</sup> The official results are obtained by running the official codes and models. <br/>
+<sup>3</sup> Different from the official codes, where `zero padding` is used for border frames, we use `new_info` strategy. <br/>
+<sup>4</sup> Y or RGB denotes the evaluation on Y (luminance) or RGB channels.
 
 ## TOF
 The models are converted from the [officially released models](https://github.com/anchen1011/toflow).<br/>
@@ -48,5 +55,5 @@ The models are converted from the [officially released models](https://github.co
 | TOF_official<sup>2</sup> | [Vid4] (Y<sup>3</sup>) 25.86/0.7626 [[↓Results]](https://drive.google.com/open?id=1Xp5U6uZeM44ShzawfuW_E-NmQ30hk-Be)<br/> (RGB)  24.38/0.7403 | (Y) 25.89/0.7651 [[↓Results]](https://drive.google.com/open?id=1WY3CcdzbRhpvDi3aGc1jAhIbeC6GUrM8)<br/> (RGB)  24.41/0.7428 |
 
 <sup>1</sup> The official results are obtained by running the official codes and models. Note that TOFlow does not provide a strategy for border frame recovery and we simply use a `replicate` strategy for border frames. <br/>
-<sup>2</sup> The converted model has slightly different results, due to the implementation. We use `new_info` strategy for border frames. <br/>
+<sup>2</sup> The converted model has slightly different results, due to different implementation. And we use `new_info` strategy for border frames. <br/>
 <sup>3</sup> Y or RGB denotes the evaluation on Y (luminance) or RGB channels.
