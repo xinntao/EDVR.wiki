@@ -17,7 +17,7 @@ EDVR\_(training dataset)\_(track name)\_(model complexity)
     - **L** (Large): # of channels = 128, # of back residual blocks = 40. This setting is used in our competition submission.
     - **M** (Moderate): # of channels = 64, # of back residual blocks = 10.
 
-[Download Models from Google Drive](https://drive.google.com/open?id=1Zpc7YLcNYVXq2jOYngi1M5Iyxz4QNWCa)
+[Download Models from Google Drive](https://drive.google.com/open?id=1WfROVUqKOBS5gGvQzBfU1DNZ4XwPA3LD)
 
 | Model name |[Test Set] PSNR/SSIM | 
 |:----------:|:----------:|
