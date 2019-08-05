@@ -29,6 +29,18 @@ EDVR\_(training dataset)\_(track name)\_(model complexity)
 | EDVR_REDS_deblurcomp_L | [REDS] (RGB) 30.24/0.8567 [[↓Results]](https://drive.google.com/open?id=1VjC4fXBXy0uxI8Kwxh-ijj4PZkfsLuTX)  | 
 
 <sup>1</sup> Y or RGB denotes the evaluation on Y (luminance) or RGB channels.
+
+#### Stage 2 models for the NTIRE19 Competition
+[Download Models from Google Drive](https://drive.google.com/drive/folders/1PMoy1cKlIYWly6zY0tG2Q4YAH7V_HZns?usp=sharing)
+
+| Model name |[Test Set] PSNR/SSIM | 
+|:----------:|:----------:|
+| EDVR_REDS_SR_Stage2 | [REDS] (RGB) / [[↓Results]]()|
+| EDVR_REDS_SRblur_Stage2 | [REDS] (RGB) / [[↓Results]]()|
+| EDVR_REDS_deblur_Stage2 | [REDS] (RGB) / [[↓Results]]()|
+| EDVR_REDS_deblurcomp_Stage2 | [REDS] (RGB) / [[↓Results]]()  | 
+
+
 ## DUF
 The models are converted from the [officially released models](https://github.com/yhjo09/VSR-DUF). <br/>
 [Download Models from Google Drive](https://drive.google.com/open?id=1seY9nclMuwk_SpqKQhx1ItTcQShM5R50)
