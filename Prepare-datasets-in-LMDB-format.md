@@ -40,6 +40,8 @@ The description of the REDS dataset can be found in [Open-VideoRestoration](http
 1. Download the datasets<br/>
 The official REDS datasets have not been released yet. You can download them from the CodaLab-NTIRE19 after registration. The download links are sorted as follows:
 
+**If you find the links are invalid, please refer to the official site: https://seungjunnah.github.io/Datasets/reds.html**
+
 | track | links (training) | links (validation)|links (testing)|
 |:----------:|:----------:|:----------:|:----------:|
 | Ground-truth| [train_sharp - part1](https://data.vision.ee.ethz.ch/timofter/NTIRE19video/train_sharp_part1.zip), [part2](https://data.vision.ee.ethz.ch/timofter/NTIRE19video/train_sharp_part2.zip), [part3](https://data.vision.ee.ethz.ch/timofter/NTIRE19video/train_sharp_part3.zip) |[val_sharp](https://cv.snu.ac.kr/~snah/Deblur/dataset/REDS/REDS_validation_set/val_sharp.zip) | Not Available |- |
