@@ -21,7 +21,3 @@ The next question is why the loss curve does not decrease. It does not make sens
 <p align="center">
   <img height="280" src="https://raw.githubusercontent.com/xinntao/public-figures/master/EDVR/FAQs_training_loss_curve_smooth_zoom.png">
 </p>
-
-#### Q: Errors when compiling the DCNv2
-**Related issues**: [#8](https://github.com/xinntao/EDVR/issues/8), [#17](https://github.com/xinntao/EDVR/issues/17), [#58](https://github.com/xinntao/EDVR/issues/58) <br/>
-**Description**:
